@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style></style>
+    <title>EcoQuiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <h1>Bem-vindo ao EcoQuiz!</h1>
+        <p id="intro-text"></p> <!-- Texto introdutório aqui -->
+
+        <div id="question-container" class="question-container">
+            <!-- A pergunta será exibida aqui -->
+        </div>
+
+        <div id="answers-container" class="answers-container">
+            <!-- As alternativas serão exibidas aqui -->
+        </div>
+
+        <p id="status-message"></p> <!-- Para exibir se a resposta está correta ou incorreta -->
+
+        <button id="next-btn" onclick="nextQuestion()">Próxima Pergunta</button>
+
+        <div id="score-popup" style="display: none;">
+            <p id="final-score"></p>
+            <button onclick="closePopup()">Fechar</button>
+        </div>
+
+        <div id="ranking-container">
+            <!-- Ranking dos usuários será exibido aqui -->
+        </div>
+    </div>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>
